@@ -10,7 +10,7 @@ use Symfony\Component\Routing\Annotation\Route;
  * CRUD grid for the access-control rules (table `access_control`, entity owned
  * by fedale/access-control-bundle). The bundle repository doesn't implement the
  * grid's search() contract, so the data provider builds a fallback QueryBuilder
- * from `alias`/`searchFields` below.
+ * from `alias`/`search` below.
  *
  * Reminder: with default_policy: deny the table must keep at least one
  * permissive rule, and the rule cache (cache.app) must be cleared after edits —
@@ -48,12 +48,14 @@ class AccessControlController extends AbstractCrudGridController
             'alias' => 'ac',
             'pagination' => ['defaultPageSize' => 20],
             // Applied to the fallback QueryBuilder (bundle repo has no search()).
-            'searchFields' => [
-                'name' => ['text', 'ac.name'],
-                'path' => ['text', 'ac.path'],
-                'host' => ['text', 'ac.host'],
-                'active' => ['boolean', 'ac.active'],
-                'allow' => ['boolean', 'ac.allow'],
+            'search' => [
+                'map' => [
+                    'name' => ['text', 'ac.name'],
+                    'path' => ['text', 'ac.path'],
+                    'host' => ['text', 'ac.host'],
+                    'active' => ['boolean', 'ac.active'],
+                    'allow' => ['boolean', 'ac.allow'],
+                ],
             ],
             'sort' => [
                 'map' => [
