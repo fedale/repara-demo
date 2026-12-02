@@ -1550,42 +1550,49 @@
         },
         {
             "name": "fedale/access-control-bundle",
-            "version": "v1.0.0",
+            "version": "v1.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/fedale/access-control-bundle.git",
-                "reference": "39908cc4bc1827edee23a9dab24aaefcbc19b414"
+                "reference": "10b098e8a9d9bc0a5bc8052e43acbd63f4a2d4d4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/fedale/access-control-bundle/zipball/39908cc4bc1827edee23a9dab24aaefcbc19b414",
-                "reference": "39908cc4bc1827edee23a9dab24aaefcbc19b414",
+                "url": "https://api.github.com/repos/fedale/access-control-bundle/zipball/10b098e8a9d9bc0a5bc8052e43acbd63f4a2d4d4",
+                "reference": "10b098e8a9d9bc0a5bc8052e43acbd63f4a2d4d4",
                 "shasum": ""
             },
             "require": {
                 "php": "^8.2",
                 "psr/cache": "^3.0",
                 "psr/event-dispatcher": "^1.0",
-                "symfony/config": "^6.4 || ^7.0",
-                "symfony/console": "^6.4 || ^7.0",
-                "symfony/dependency-injection": "^6.4 || ^7.0",
-                "symfony/event-dispatcher": "^6.4 || ^7.0",
-                "symfony/http-foundation": "^6.4 || ^7.0",
-                "symfony/http-kernel": "^6.4 || ^7.0",
-                "symfony/security-bundle": "^6.4 || ^7.0",
-                "symfony/security-core": "^6.4 || ^7.0"
+                "symfony/config": "^6.4 || ^7.0 || ^8.0",
+                "symfony/console": "^6.4 || ^7.0 || ^8.0",
+                "symfony/dependency-injection": "^6.4 || ^7.0 || ^8.0",
+                "symfony/event-dispatcher": "^6.4 || ^7.0 || ^8.0",
+                "symfony/http-foundation": "^6.4 || ^7.0 || ^8.0",
+                "symfony/http-kernel": "^6.4 || ^7.0 || ^8.0",
+                "symfony/security-bundle": "^6.4 || ^7.0 || ^8.0",
+                "symfony/security-core": "^6.4 || ^7.0 || ^8.0"
             },
             "require-dev": {
-                "doctrine/doctrine-bundle": "^2.8",
+                "doctrine/doctrine-bundle": "^2.8 || ^3.0",
                 "doctrine/orm": "^2.14 || ^3.0",
                 "phpunit/phpunit": "^11.0",
-                "symfony/cache": "^6.4 || ^7.0"
+                "symfony/cache": "^6.4 || ^7.0 || ^8.0",
+                "symfony/http-client": "^6.4 || ^7.0 || ^8.0"
             },
             "suggest": {
                 "doctrine/doctrine-bundle": "Necessario quando 'provider: doctrine'",
-                "doctrine/orm": "Necessario quando 'provider: doctrine' (sorgente regole di default)"
+                "doctrine/orm": "Necessario quando 'provider: doctrine' (sorgente regole di default)",
+                "symfony/http-client": "Necessario quando 'provider: api'"
             },
             "type": "symfony-bundle",
+            "extra": {
+                "branch-alias": {
+                    "dev-main": "1.1-dev"
+                }
+            },
             "autoload": {
                 "psr-4": {
                     "Fedale\\AccessControlBundle\\": "src/"
@@ -1595,11 +1602,20 @@
             "license": [
                 "MIT"
             ],
+            "description": "Symfony bundle for dynamic access control and authorization management",
+            "keywords": [
+                "acl",
+                "authorization",
+                "bundle",
+                "permissions",
+                "rbac",
+                "symfony"
+            ],
             "support": {
-                "issues": "https://github.com/fedale/access-control/issues",
-                "source": "https://github.com/fedale/access-control/tree/v1.0.0"
+                "issues": "https://github.com/fedale/access-control-bundle/issues",
+                "source": "https://github.com/fedale/access-control-bundle/tree/v1.1.1"
             },
-            "time": "2026-06-11T13:35:53+00:00"
+            "time": "2026-12-02T12:17:00+00:00"
         },
         {
             "name": "fedale/gridview-bundle",
