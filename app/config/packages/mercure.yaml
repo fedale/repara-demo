@@ -3,6 +3,9 @@ mercure:
         default:
             url: '%env(default::MERCURE_URL)%'
             public_url: '%env(default::MERCURE_PUBLIC_URL)%'
+            # MercureBundle 0.6+ defaults to protocol 1.0, which requires iss/sub/client_id
+            # claims; the dunglas/mercure hub in docker-compose.yml speaks the 0.x protocol.
+            protocol_version: '0.x'
             jwt:
                 secret: '%env(MERCURE_JWT_SECRET)%'
                 publish: '*'

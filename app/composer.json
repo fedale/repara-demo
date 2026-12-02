@@ -23,16 +23,6 @@
                     "fedale/rbac-bundle": "1.0"
                 }
             }
-        },
-        {
-            "type": "path",
-            "url": "../{setting-bundle}",
-            "options": {
-                "symlink": true,
-                "versions": {
-                    "fedale/setting-bundle": "1.0"
-                }
-            }
         }
     ],
     "require": {
